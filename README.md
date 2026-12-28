@@ -43,13 +43,17 @@ Il progetto nasce per offrire uno strumento leggero, veloce e completamente offl
 
 <div align="center">
 
-| Home (dark) | Home (light) |
+| Home (dark) | PDF Preview |
 |:---:|:---:|
-| ![Home dark](docs/screenshots/home_dark.png) | ![Home light](docs/screenshots/home_light.png) |
+| ![Home Screen](docs/screenshots/home_screen.png) | ![PDF Preview](docs/screenshots/pdf_preview.png) |
 
-| Anteprima OCR | Export |
+| HD / PATH |
 |:---:|:---:|
-| ![Preview](docs/screenshots/preview.png) | ![Export](docs/screenshots/export.png) |
+| ![HD / PATH](docs/screenshots/hd_and_path.png) |
+
+| Theme (dark&light) | Settings |
+|:---:|:---:|
+| ![Theme](docs/screenshots/light_theme.png) | ![Settings](docs/screenshots/settings.png) |
 
 </div>
 
