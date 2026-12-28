@@ -39,6 +39,23 @@ Il progetto nasce per offrire uno strumento leggero, veloce e completamente offl
 
 ---
 
+## 📸 Screenshot
+
+<div align="center">
+
+| Home (dark) | Home (light) |
+|:---:|:---:|
+| ![Home dark](docs/screenshots/home_dark.png) | ![Home light](docs/screenshots/home_light.png) |
+
+| Anteprima OCR | Export |
+|:---:|:---:|
+| ![Preview](docs/screenshots/preview.png) | ![Export](docs/screenshots/export.png) |
+
+</div>
+
+---
+
+
 ## 🧱 Stack tecnologico
 
 | Componente | Tecnologia |
