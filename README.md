@@ -48,7 +48,7 @@ Il progetto nasce per offrire uno strumento leggero, veloce e completamente offl
 | ![Home Screen](docs/screenshots/home_screen.png) | ![PDF Preview](docs/screenshots/pdf_preview.png) |
 
 | HD / PATH |
-|:---:|:---:|
+|:---:|
 | ![HD / PATH](docs/screenshots/hd_and_path.png) |
 
 | Theme (dark&light) | Settings |
