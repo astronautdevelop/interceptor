@@ -77,6 +77,15 @@ Il progetto nasce per offrire uno strumento leggero, veloce e completamente offl
 
 ---
 
+## 📥 Download
+L'applicazione è portatile non devi installare nulla. Scarica - Esegui - Fatto!!
+
+⚠️ Importante: Devi scaricare 7zip per poter scaricare il contenuto del file, perchè necessita di doppia estrazione. 
+- 1° Estrai con ZIP (semplice)
+- 2° Estrai il contenuto con 7zip
+
+---
+
 ## 🚀 Installazione e avvio
 
 ### Requisiti
